@@ -1,0 +1,91 @@
+Final Project Documentation
+Website Development Project: Neeraj Climate Hub (SDG 13 - Climate Action
+
+PROJECT OVERVIEW
+The Neeraj Climate Hub is a multi-page website developed as part of the Web Development Assignment. 
+It addresses United Nations Sustainable Development Goal (SDG) 13: Climate Action.
+The website is designed to spread awareness about climate change, educate users,
+and encourage participation through interactive modules such as fundraising, contact forms, and authentication systems.
+
+
+OBJECTIVE
+The objective of this project is to apply web development skills to design and build a functional,
+informative, and visually appealing website that addresses the United Nations Sustainable Development Goal (SDG) 13: Climate Action. 
+The website aims to raise awareness about climate change, educate users on its impact, 
+and provide actionable solutions for individuals and communities to contribute to climate action efforts. Additionally, 
+the project includes features like user authentication, fundraising modules, and a contact system to enhance interactivity 
+and engagement.
+
+
+Problem Statement
+Climate change is one of the most urgent challenges facing our planet today.
+Rising global temperatures, deforestation, pollution, and unsustainable practices threaten ecosystems and human life. 
+Awareness and collective action are crucial to mitigating these effects. 
+The website 'Neeraj Climate Hub' was developed to educate users about climate challenges and motivate them to take part 
+in solutions through knowledge sharing, community support, and online engagement.
+
+
+Key Features of the Website
+1.	Home Page: Overview of climate change and introduction to the solution.
+
+2.	SDG Page: Detailed explanation of SDG 13 and its relevance.
+
+3.	Contain information page for each card separately. CLICK on “LEARN MORE” do login and visit INFORMATION PAGE.
+
+4.	About Page: Background information and purpose of the project.
+
+
+5.	Contact Page: Contact form with PHP backend and success page.
+
+6.	Fundraising Module: A section dedicated to climate action funding initiatives.
+
+
+7.	User Authentication: Login and Signup system with database integration.
+
+8.	Visual Design: Use of climate-related images and consistent CSS styling.
+
+
+9.	Responsive Navigation: Ensures smooth user experience across pages.
+
+10.	Flexible for all devices and display size.
+
+
+Technical Implementation
+The website is built using HTML and CSS for structure and design, with PHP for backend functionality, 
+including form handling and user authentication. A MySQL database (neerajclimatehub.sql) is used to store user 
+login and signup data. The site incorporates responsive design principles and includes navigation menus, multimedia elements, 
+and styled components for enhanced user experience. The project goes beyond the assignment requirements by integrating backend 
+logic and fundraising features.
+
+Research & Relevance
+
+This project is based on SDG 13: Climate Action. Research included studying UN climate reports, 
+IPCC assessments, and government initiatives in India and globally. The website translates these insights 
+into a user-friendly platform, enhancing outreach and impact.
+
+
+File Structure-
+`main-index.html` → Home Page 
+`sdg.html` → SDG 13 Page –
+`about/about.html` → About Page
+`contact/contact.html` → Contact Page 
+`login.html` / `sign.html` → Login & Signup Pages
+`fund/fund.php` → Fundraising module 
+`style1.css`, `fundraising.css` → Stylesheets 
+`database/neerajclimatehub.sql` → Database schema 
+
+Setup Guide 
+1. Install a local server environment such as **XAMPP, WAMP, or LAMP**. 
+2. Place the project folder in the `htdocs` directory (if using XAMPP). 
+3. Open **phpMyAdmin** and import the `neerajclimatehub.sql` database file.
+4. Start Apache and MySQL services. 
+5. Access the website via  
+( http://localhost/NEERAJ-WEBDEVELOPMENT-SDG/main-index.html )
+
+Conclusion
+The Neeraj Climate Hub project fulfills the requirements of the Web Development Assignment by aligning with SDG 13: 
+Climate Action. It provides informative content, raises awareness, and encourages user participation through interactive features. 
+With its technical depth, clear problem statement, and innovative features, the project demonstrates strong design, development, 
+and problem-solving skills. Screenshots of the website pages will illustrate the final implementation clearly.
+
+

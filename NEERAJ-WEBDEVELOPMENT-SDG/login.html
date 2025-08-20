@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - Neeraj Climate Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style1.css"> 
+</head>
+<body class="login-page">
+
+<input type="checkbox" id="nav-toggle" class="nav-toggle">
+<nav class="navbar">
+  <div class="nav-logo">🌍 NEERAJ CLIMATE HUB</div>
+  <label for="nav-toggle" class="hamburger">&#9776;</label>
+  <div class="nav-menu">
+    <div class="nav-links">
+      <a href="sdg.html">Home</a>
+      <a href="about/about.html">About</a>
+      <a href="fund/fund.php">Fund</a>
+      <a href="contact/contact.html">Contact</a>
+    </div>
+    <div class="nav-buttons">
+      <a href="sign.html" class="btn login">Sign</a>
+    </div>
+  </div>
+</nav>
+
+<section class="login-section">
+  <div class="login-box">
+    <h2>🔐 Login to Neeraj Climate Hub</h2>
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="EMAIL@MAIL.com" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="••••••••" required>
+      </div>
+      <button type="submit" class="login-submit">🌍 Log In</button>
+      <p class="forgot"><a href="#">Forgot Password?</a></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy;🌲🌴 2025 NEERAJ Hub. All rights reserved🌴🌲.</p>
+  <div class="social-links">
+    <a href="https://facebook.com/" target="_blank" class="social-icon facebook">Facebook</a>
+    <a href="https://instagram.com/" target="_blank" class="social-icon instagram">Instagram</a>
+    <a href="https://twitter.com/" target="_blank" class="social-icon twitter">Twitter</a>
+    <a href="https://linkedin.com/" target="_blank" class="social-icon linkedin">LinkedIn</a>
+    <a href="https://github.com/yourusername" target="_blank" class="social-icon github">GitHub</a>
+    <a href="mailto:youremail@example.com" class="social-icon email">Email</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const email = document.getElementById("email").value;
+    const pass = document.getElementById("password").value;
+    if (email === "admin@mail.com" && pass === "1234") {
+        localStorage.setItem("isLoggedIn", "true");
+        let redirectPage = localStorage.getItem("redirectAfterLogin") || "sdg.html";
+        localStorage.removeItem("redirectAfterLogin");
+        window.location.href = redirectPage;
+    } else {
+        alert("Invalid email or password");
+    }
+});
+</script>
+
+</body>
+</html>

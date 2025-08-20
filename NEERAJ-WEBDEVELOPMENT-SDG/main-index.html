@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDG Showcase</title>
+<style>
+    *{ margin: 0; padding: 0; box-sizing: border-box; }
+    body, html {
+        height: 100%;
+        width: 100%;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+    .bg {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-size: cover;
+        background-position: center;
+        transition: background-image 1s ease-in-out;
+        z-index: -1;
+    }
+    .center-text {
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: white;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    .center-text h1 {
+        font-size: 3rem;
+        animation: fadeScale 4s infinite;
+    }
+    @keyframes fadeScale {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.15); }
+    }
+
+    
+    .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 14px 35px;
+        background: linear-gradient(135deg, #00ff88, #00c4ff);
+        color: white;
+        font-size: 1.3rem;
+        font-weight: bold;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0 0 20px rgba(0,255,136,0.7), 0 0 40px rgba(0,196,255,0.5);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        animation: pulseGlow 2s infinite;
+    }
+    .btn:hover {
+        transform: scale(1.15);
+        box-shadow: 0 0 25px rgba(0,255,136,0.9), 0 0 50px rgba(0,196,255,0.7);
+    }
+    @keyframes pulseGlow {
+        0%, 100% {
+            box-shadow: 0 0 15px rgba(0,255,136,0.7), 0 0 35px rgba(0,196,255,0.5);
+        }
+        50% {
+            box-shadow: 0 0 25px rgba(0,255,136,1), 0 0 55px rgba(0,196,255,0.8);
+        }
+    }
+
+    .footer p {
+    color: #fff; 
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.footer {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    backdrop-filter: blur(8px);
+    background: rgba(223, 223, 223, 0); 
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0); 
+}
+
+.social-icon {
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.9em;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+    
+    .social-icon.facebook:hover { background: #3b5998; }
+    .social-icon.instagram:hover { background: #e4405f; }
+    .social-icon.twitter:hover { background: #1da1f2; }
+    .social-icon.linkedin:hover { background: #0077b5; }
+    .social-icon.github:hover { background: #24292e; }
+    .social-icon.email:hover { background: #ff9800; }
+</style>
+</head>
+<body>
+
+<div class="bg" id="background"></div>
+
+<div class="center-text">
+    <h1>Sustainable Development Goals</h1>
+    <a href="sdg.html" class="btn">HOME PAGE</a>
+</div>
+
+
+<footer class="footer">
+  <p>&copy;🌲🌴 2025 NEERAJ Hub. All rights reserved🌴🌲.</p>
+  
+  <div class="social-links">
+    <a href="https://facebook.com/" target="_blank" class="social-icon facebook">Facebook</a>
+    <a href="https://instagram.com/" target="_blank" class="social-icon instagram">Instagram</a>
+    <a href="https://twitter.com/" target="_blank" class="social-icon twitter"> Twitter</a>
+    <a href="https://linkedin.com/" target="_blank" class="social-icon linkedin"> LinkedIn</a>
+    <a href="https://github.com/yourusername" target="_blank" class="social-icon github"> GitHub</a>
+    <a href="mailto:youremail@example.com" class="social-icon email">Email</a>
+  </div>
+</footer>
+
+<script>
+const images = [
+    "img/forest.jpg",
+    "img/earth.jpg"
+];
+let currentIndex = 0;
+const bg = document.getElementById("background");
+function changeBackground() {
+    bg.style.backgroundImage = `url('${images[currentIndex]}')`;
+    currentIndex = (currentIndex + 1) % images.length;
+}
+changeBackground();
+setInterval(changeBackground, 4000);
+</script>
+
+</body>
+</html>
